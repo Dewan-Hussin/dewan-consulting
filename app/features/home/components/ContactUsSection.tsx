@@ -38,7 +38,7 @@ export default function ContactUsSection() {
           </div>
 
           <Link
-            href="/contact"
+            href="/contact-us"
             className={cn(
               "group relative inline-flex shrink-0 items-center justify-center gap-3",
               "rounded-xl bg-main px-6 py-3.5",
