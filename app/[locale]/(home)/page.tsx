@@ -3,7 +3,7 @@ import HeroSection from "@/app/features/home/components/HeroSection";
 import { getTranslations } from "next-intl/server";
 import AboutUs from "@/app/features/home/components/AboutUs";
 import ServicesSection from "@/app/features/home/components/ServicesSection";
-import ContactUs from "@/app/features/home/components/ContactUs";
+import ContactUsSection from "@/app/features/home/components/ContactUsSection";
 import ProductsSection from "@/app/features/home/components/ProductsSection";
 
 export default async function HomePage() {
@@ -17,7 +17,7 @@ export default async function HomePage() {
         <AboutUs />
         <ServicesSection />
         <ProductsSection />
-        {/* <ContactUs /> */}
+        <ContactUsSection />
       </main>
     </>
   );

@@ -98,7 +98,7 @@ export default async function RootLayout({
           <Navbar />
           <PalettePanel />
           {children}
-          {/* <Footer /> */}
+          <Footer />
         </NextIntlClientProvider>
       </body>
     </html>
