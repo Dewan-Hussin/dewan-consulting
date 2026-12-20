@@ -1,9 +1,9 @@
 import { Link } from "@/i18n/navigation";
 const footerLinks = [
   { label: "Home", href: "/" },
-  { label: "About Us", href: "/about" },
-  { label: "Our Services", href: "/services" },
-  { label: "Contact Us", href: "/contact" },
+  { label: "About Us", href: "/about-us/who-we-are" },
+  { label: "Our Products", href: "/our-products" },
+  { label: "Contact Us", href: "/contact-us" },
 ];
 
 export default function FooterNavigation() {
