@@ -145,13 +145,13 @@ const OurTeamCard = ({ member, featured = false }: OurTeamCardProps) => {
               featured ? "justify-center" : "",
             )}
           >
-            <span className="flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-main">
+            <span className="flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-main/50">
               <BriefcaseBusiness size={14} />
               {member.title}
             </span>
 
             {featured && (
-              <span className="rounded-full bg-main/10 px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wider text-main">
+              <span className="rounded-full bg-main/10 px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wider text-main/80">
                 Leadership
               </span>
             )}
@@ -160,7 +160,7 @@ const OurTeamCard = ({ member, featured = false }: OurTeamCardProps) => {
           {/* Name */}
           <h3
             className={`
-              font-bold tracking-tight text-slate-900
+              font-bold tracking-tight text-main
               ${featured ? "text-lg sm:text-2xl" : "text-base sm:text-lg"}
             `}
           >
@@ -169,7 +169,7 @@ const OurTeamCard = ({ member, featured = false }: OurTeamCardProps) => {
 
           {/* Description */}
           {member.description && (
-            <p className="mt-2 line-clamp-2 text-xs leading-relaxed text-slate-500 sm:text-sm">
+            <p className="mt-2 line-clamp-2 text-xs leading-relaxed text-main/60 sm:text-sm">
               {member.description}
             </p>
           )}

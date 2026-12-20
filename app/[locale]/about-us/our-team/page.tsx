@@ -88,8 +88,8 @@ export default function OurTeamPage() {
   const teamMembers = ourTeamMembers.slice(1);
 
   return (
-    <main className="bg-second">
-      <section className="relative  py-25 min-h-svh w-full overflow-hidden bg-second/50 text-main/50 dark:bg-background dark:text-white/50">
+    <main className="bg-white">
+      <section className="relative py-25 min-h-svh w-full overflow-hidden text-main/50 dark:bg-background dark:text-white/50 ">
         <div className="relative mx-auto flex max-w-7xl flex-col space-y-16 px-4 pb-10 sm:px-6 lg:px-8">
           {/* Header */}
           <header className="flex flex-col gap-7">
@@ -114,7 +114,7 @@ export default function OurTeamPage() {
           </header>
 
           {/* Team Members */}
-          <section className="space-y-12 rounded-3xl border border-main/10 bg-white/40 p-5 sm:p-8 lg:p-10">
+          <section className="space-y-12 rounded-3xl border border-main/10 bg-white shadow-2xl shadow-main p-5 sm:p-8 lg:p-10">
             {/* Leadership */}
             {manager && (
               <Reveal delay={170}>

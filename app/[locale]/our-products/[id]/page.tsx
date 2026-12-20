@@ -48,7 +48,7 @@ export default async function ProductDetailsPage({ params }: Props) {
   );
 
   return (
-    <main className="min-h-screen bg-second dark:bg-[#1e1e1e] ">
+    <main className="min-h-screen bg-white dark:bg-[#1e1e1e] ">
       <div className="container mx-auto px-4 py-25 sm:px-6 lg:px-8">
         {/* Breadcrumb */}
         <Reveal>

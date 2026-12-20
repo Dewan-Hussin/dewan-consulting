@@ -12,7 +12,7 @@ const team = [
 
 export default function TeamSection() {
   return (
-    <section className="relative bg-white text-navy-950 dark:bg-background dark:text-white">
+    <section className="relative bg-white text-main dark:bg-background dark:text-white">
       <div className="mx-auto max-w-7xl px-4 py-20 sm:px-6 md:py-28 lg:px-8">
         <div className="mb-12 flex flex-wrap items-end justify-between gap-6">
           <div className="max-w-2xl">
@@ -22,12 +22,12 @@ export default function TeamSection() {
             <Reveal delay={80}>
               <h2 className="mt-6 text-balance text-3xl font-bold tracking-tight sm:text-4xl lg:text-5xl">
                 The team the software{" "}
-                <span className="text-brand">is written for.</span>
+                <span className="text-main">is written for.</span>
               </h2>
             </Reveal>
           </div>
           <Reveal delay={160}>
-            <p className="max-w-xs text-pretty text-sm leading-relaxed text-navy-950/60 dark:text-white/55">
+            <p className="max-w-xs text-pretty text-sm leading-relaxed text-main/60 dark:text-white/55">
               Small enough that everyone here has reopened their own code. Old
               enough to have learned what that costs.
             </p>
@@ -43,7 +43,7 @@ export default function TeamSection() {
                 </div>
                 <div>
                   <h3 className="font-bold tracking-tight">{person.name}</h3>
-                  <p className="mt-0.5 text-sm text-navy-950/60 dark:text-white/55">{person.role}</p>
+                  <p className="mt-0.5 text-sm text-main/60 dark:text-white/55">{person.role}</p>
                 </div>
               </div>
             </Reveal>

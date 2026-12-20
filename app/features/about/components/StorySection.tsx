@@ -4,7 +4,7 @@ import { SectionEyebrow } from "../../../../components/shared/SectionEyebrow";
 
 export default function StorySection() {
   return (
-    <section className="relative overflow-hidden bg-second/50 text-main dark:bg-background dark:text-white">
+    <section className="relative overflow-hidden bg-white text-main dark:bg-background dark:text-white">
       <div className="mx-auto max-w-7xl px-4 py-20 pb-28 sm:px-6 md:py-28 lg:px-8">
         <div className="grid items-start gap-16 lg:grid-cols-12 lg:gap-12">
           {/* copy */}

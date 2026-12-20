@@ -9,7 +9,7 @@ const ProductCard = lazy(
 
 export default function ProductsPage() {
   return (
-    <main className=" mx-auto px-4 py-16 sm:px-6 lg:px-8 bg-second dark:bg-[#1e1e1e]">
+    <main className=" mx-auto px-4 py-16 sm:px-6 lg:px-8 bg-white dark:bg-[#1e1e1e]">
       <div className="container mx-auto">
         {/* Page Header */}
         <header className="mx-auto max-w-2xl space-y-4 py-12 text-center sm:py-16">

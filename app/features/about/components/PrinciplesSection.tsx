@@ -27,7 +27,7 @@ const principles = [
 
 export default function PrinciplesSection() {
   return (
-    <section className="relative bg-second text-main dark:bg-background dark:text-white">
+    <section className="relative bg-white text-main dark:bg-background dark:text-white">
       <div className="mx-auto max-w-7xl px-4 py-20 sm:px-6 md:py-28 lg:px-8">
         <div className="grid gap-12 lg:grid-cols-12 lg:gap-16">
           {/* sticky heading */}
