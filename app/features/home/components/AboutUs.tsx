@@ -101,7 +101,7 @@ export default function AboutUs() {
               {/* CTA */}
               <div className="pt-2">
                 <Link
-                  href="/about-us"
+                  href="/about-us/who-we-are"
                   className={cn(
                     buttonVariants({ variant: "default", size: "sm" }),
                     "group inline-flex h-11 gap-2 rounded-md",
